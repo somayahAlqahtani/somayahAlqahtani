@@ -1,6 +1,6 @@
 # Somayah Alqahtani
 
-Computer Science graduate with from King Khalid University, interested in Artificial Intelligence, Machine Learning, and applied AI research.
+Computer Science graduate from King Khalid University, interested in Artificial Intelligence, Machine Learning, and applied AI research.
 
 ## Projects
 
